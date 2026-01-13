@@ -1,0 +1,56 @@
+# =========================
+# Python bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.env/
+.env.bak/
+.venv/
+
+# =========================
+# PyTest
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Data & artifacts
+# =========================
+data/train_vectors.pt
+data/test_vectors.pt
+data/artifacts/
+data/*.pt
+data/*.pkl
+data/raw/*.csv
+
+# =========================
+# Raw data (optional)
+# Uncomment if dataset should NOT be committed
+# =========================
+# data/raw/
+
+# =========================
+# Logs & outputs
+# =========================
+*.log
+
+# =========================
+# IDE / Editor settings
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
