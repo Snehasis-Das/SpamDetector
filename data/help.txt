@@ -1,0 +1,2 @@
+For the original project we used the dataset : "https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset"
+To be able to use the project without any changes download the dataset, update the name in "src/config.py" and add the csv to "<project_root>/data/raw/".
